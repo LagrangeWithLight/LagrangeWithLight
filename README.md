@@ -1,6 +1,4 @@
 # LagrangeWithLight
-## Stats
-![LagrangeWithLight's GitHub stats](https://ghstats.kxl.chat/api?username=LagrangeWithLight)
 ## Intro
 Hi there, it's **LagrangeWithLight** here. You probably know me by the handle "**Aer**" also.
 
