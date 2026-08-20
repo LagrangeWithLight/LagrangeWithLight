@@ -1,4 +1,6 @@
 # LagrangeWithLight
+## Stats
+[![LagrangeWithLight's GitHub stats](https://github-stats-extended.vercel.app/api?username=LagrangeWithLight)](https://github.com/stats-organization/github-stats-extended)
 ## Intro
 Hi there, it's **LagrangeWithLight** here. You probably know me by the handle "**Aer**" also.
 
